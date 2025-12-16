@@ -1,0 +1,35 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>无标题文档</title>
+	<link rel="stylesheet" href="style.css">
+	<link rel="manifest" href="manifest.webmanifest">
+</head>
+
+<body>
+	<h1>我的离线网站测试</h1>
+	<p>如果断网了，你还能看到那个蓝色的背景，说明成功了！</p>
+	<img src="logo.png" alt="测试图片" width="200">
+	<br><br>
+	<input type="text" id="noteInput" placeholder="写点什么...">
+	<button id="saveBtn">保存笔记</button>
+	<ul id="noteList"></ul>
+	<script src="db.js"></script>
+	<script>
+  // 1. 检查浏览器是否支持 Service Worker
+  if ('serviceWorker' in navigator) {
+    // 2. 尝试注册 sw.js 文件
+    navigator.serviceWorker.register('./sw.js')
+      .then(function(registration) {
+        console.log('恭喜！Service Worker 注册成功！');
+		
+      })
+      .catch(function(error) {
+        console.log('注册失败，原因：', error);
+      });
+  }
+</script>
+</body>
+</html>
+

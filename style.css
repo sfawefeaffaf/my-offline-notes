@@ -1,0 +1,11 @@
+/* CSS Document */
+body {
+    background-color: #e0f7fa; /* 浅蓝色背景 */
+    font-family: 'Microsoft YaHei', sans-serif;
+    text-align: center;
+    padding: 50px;
+}
+
+h1 {
+    color: #006064;
+}
